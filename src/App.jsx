@@ -3,7 +3,7 @@ import axios from 'axios'
 import './App.css'
 
 // Replace with your Vercel deployment URL
-const API_BASE = "https://tp2-nodejs-rest-api.vercel.app";
+const API_BASE = "https://tp2-nodejs-rest-api.vercel.app/api/members";
 
 function App() {
   const [members, setMembers] = useState([]);
